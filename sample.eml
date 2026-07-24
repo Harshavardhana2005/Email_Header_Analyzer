@@ -1,0 +1,12 @@
+Received: from mail-pj1-x10.google.com (mail-pj1-x10.google.com [209.85.216.10])
+    by mx.google.com with ESMTPS id x123so456.78
+    for <student@university.edu>; Thu, 23 Jul 2026 10:00:00 -0700
+Authentication-Results: mx.google.com;
+    spf=pass (google.com: domain of sender@example.com designates 209.85.216.10 as permitted sender);
+    dkim=pass header.i=@example.com header.s=20230601;
+From: Sender <sender@example.com>
+To: Student <student@university.edu>
+Subject: Academic Submission Confirmation
+Date: Thu, 23 Jul 2026 10:00:00 -0700
+
+This is a sample raw email file.
